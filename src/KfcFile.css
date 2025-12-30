@@ -1,0 +1,329 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+   overflow-x: hidden;
+   overflow-y: auto;
+   overflow: none;
+}
+#head_container{
+    padding: 10px;
+    display: flex;
+    position: sticky;
+    top: 0px;     
+    gap: 40px;
+    justify-content: center;
+    background-color: white;
+    
+}
+#head_paragraph{
+    padding: 10px;
+}
+#set_loc_button{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+ 
+/* navbar Section */
+#navbar{
+   width: 80vw;
+   height: 12vh;
+   position: sticky;
+    top: 0px;
+    border-bottom: 1.5px solid grey;
+    padding: 30px;
+    margin-left: 150px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+#kfc_logo_container{
+   display: flex;
+   gap: 20px;
+}
+#kfc_logo_img{
+    width: 70px;
+    height: 30px;
+}
+.menu_deal{
+    font-size: 18px;
+    padding: 5px;
+}
+#sign_container{
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#Sign_img{
+    height: 25px;
+}
+#sign_in_button{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    font-size: 18px;
+    font-weight: bold;
+}
+#hr{
+    height: 40px;
+}
+#bucket_image{
+    height: 50px;
+}
+ #start_btn_container{
+   background-color:black;
+   color: white;
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   padding: 25px;
+ }
+ #start_btn{
+   position:static;
+   /* left: 30px; */
+   font-size: 15px;
+   margin-left: 50px;
+   padding: 10px;
+   border-radius: 50px;
+   background-color: red;
+   color: white;
+   border: none;
+   outline: none;
+ }
+
+ /* menu  */
+ #browse_menu{
+   font-size: 33px;
+   padding: 30px;
+   margin-left: 120px;
+}
+ #first_div{
+   width: 90vw;
+   height: 76vh;
+   /* background-color: gray; */
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly ;
+   overflow: hidden;
+ }
+ #epic_bucket{
+   width: 40%;
+   height: 100%;
+   margin-left: 150px;
+   background-color:linen;
+   /* float:left; */
+ }
+ #epic_name{
+    text-align: center;
+    padding-top: 50px;
+ }
+#four_items{
+   width: 50%;
+   height: 100%;
+   font-size: 12px;
+   margin-left: 20px;
+   /* background-color:lightcoral; */
+   display:grid;
+   grid-template-columns: repeat(2,1fr);
+   gap: 20px;
+   column-gap: -10px;
+}
+
+.item{
+   width: 100%;
+   height: 78%;
+   /* padding: 10px; */
+}
+.item_names{
+   width: 100%;
+   height: 17.5%;
+   background-color:lightgrey;
+   padding: 10px 20px;
+   /* position: relative; */
+   /* top: 10px; */
+   /* left: 10px; */
+   text-align: center;
+}
+#epic_image{
+   width: 100%;
+   height: 70%;
+}
+#epic_name{
+   margin-top: 10px;
+}
+#second_div{
+   width: 80vw;
+   height: 40vh;
+   margin-top: 20px;
+   margin-left: 150px;
+   background-color: lightgrey;
+   display: flex;
+   flex-direction:row;
+   align-items: center;
+   /* justify-content:; */
+}
+.item2{
+   width: 85%;
+   height: 50%;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content:space-evenly;
+   margin-left: 22px;
+}
+.item_names2{
+   width: 85%;
+   background-color:lightsteelblue;
+   text-align: center;
+   padding: 20px;
+   margin-left: 22px;
+}
+#third_div{
+   width: 80vw;
+   height: 40vh;
+   margin-left: 150px;
+   margin-top: 10px;
+   /* margin-top: 20px; */
+   /* background-color: brown; */
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   /* justify-content: center; */
+}
+#bevarages{
+   width: 30%;
+   height: 100%;
+   /* display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center; */
+}
+#bevarageImg{
+    width: 93%;
+}
+.item_names3{
+   width:93%;
+   background-color: plum;
+   text-align: center;
+   padding: 10px;
+
+}
+.its_finger_image{
+   width: 70%;
+   height: 50%;
+   /* margin-left: 300px; */
+}
+#finger_image{
+   width: 118%;
+}
+/* About */
+#about{
+   margin-top: 10px;
+   margin-left: 150px;
+}
+#offers{
+   width: 80vw;
+   height: 70vh;
+   /* background-color: burlywood; */
+   margin-left: 150px;
+   margin-top: 10px;
+   /* display:grid;
+   grid-template-columns: repeat(6,1fr);
+   gap: 20px; */
+   overflow-x: scroll;
+   display: flex;
+   flex-direction: row;
+   justify-content: flex-start;
+   align-items: flex-start;
+   
+}
+.orders{
+   width: 700px;
+   height: 90%;
+   margin-left: 30px;
+   background-color: lightgrey;
+   border-radius: 0px 0px 10px 10px;
+}
+.offerCard{
+   width: 250px;
+}
+.offerHeading{
+   font-size: 25px;
+   margin-top: 20px;
+   text-align: center;
+}
+.viewButton{
+   font-size: 15px;
+   outline: none;
+   border: none;
+   background-color: lightgrey;
+   border-bottom: 2px solid black;
+   margin-top: 20px;
+   margin-left: 90px;
+}
+.view{
+   font-size: 15px;
+   margin-top: 10px;
+   text-align: center;
+}
+.applyButton{
+   font-size: 20px;
+   margin-top: 30px;
+   margin-left: 70px;
+   padding: 10px;
+   outline: none;
+   border: none;
+   background-color: black;
+   color: white;
+   border-radius: 10px;
+}
+/* Footer */
+#black{
+   width: 100vw;
+   height: 60vh;
+   margin-top: 10px;
+   background-color:black;
+}
+#graps{
+   display:grid;
+   grid-template-columns: repeat(5,1fr);
+   gap: 10px;
+   row-gap: 30px;
+   column-gap: 10px;
+}
+#img{
+   width: 70px;
+   margin-left: 70px;
+}
+.title{
+   font-size: 10px;
+   color: white;
+   gap: 10px;
+   margin: 100px 10px;
+}
+.gap{
+   margin-top: 10px;
+}
+#link{
+   font-size: 15px;
+   color: white;
+   float: left;
+   margin-left: 70px;
+}
+.social{
+   width: 30px;
+   margin-left: 20px;
+}
+.payment{
+   width: 150px;
+   margin-left: 100px;
+}
